@@ -1,0 +1,23 @@
+{
+  "id": "aimtune",
+  "name": "AimTune",
+  "version": "1.0.0",
+  "description": "PureVector-style sensitivity calibration for Razer Basilisk mice.",
+  "entry": "webui.py",
+  "path": "/",
+  "startupTimeout": 60,
+  "syncRequirements": true,
+  "requires": [
+    "A Razer Basilisk mouse"
+  ],
+  "publishExclude": [
+    "aimtune.json",
+    "sessions/",
+    "RawAccel/"
+  ],
+  "keep": [
+    "aimtune.json",
+    "sessions",
+    "RawAccel"
+  ]
+}
